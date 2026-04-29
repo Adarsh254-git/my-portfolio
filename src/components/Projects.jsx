@@ -4,6 +4,7 @@ import fruit from "../assets/fruitweb.png";
 import ecommerce from "../assets/ecommerce.png";
 import game from "../assets/game.png";
 import studypoint from "../assets/study-point.png";
+import pahadisquad from "../assets/pahadisquad.png";
 
 const Projects = () => {
   const myWork = [
@@ -12,35 +13,42 @@ const Projects = () => {
       category: "Frontend Design",
       tech: "HTML • CSS",
       image: music,
-      link: "#",
+      link: "https://adarsh254-git.github.io/adarsh/",
     },
     {
       title: "E-Commerce Clone",
       category: "Web Layout",
       tech: "HTML • CSS • JS",
       image: ecommerce,
-      link: "#",
+      link: "https://adarsh254-git.github.io/Project-_2/",
     },
     {
       title: "Fruit E-Store",
       category: "Full-Stack Logic",
       tech: "React • Redux • Tailwind",
       image: fruit,
-      link: "#",
+      link: "https://react-fruit-shop.a2itpro.in/",
     },
     {
       title: "Game Website",
       category: "Frontend Layout",
       tech: "HTML • CSS • JS",
       image: game,
-      link: "#",
+      link: "https://a2itpro.in/e/Adarsh",
     },
     {
       title: "Study Point Library",
       category: "Frontend Design",
-      tech: "HTML • CSS",
+      tech: "React • Tailwind CSS",
       image: studypoint,
-      link: "#",
+      link: "https://study-point-library-bhawarna.vercel.app/",
+    },
+    {
+      title: "The Pahadi Squad",
+      category: "Travel & Expedition",
+      tech: "React • Tailwind CSS • Node.js",
+      image: pahadisquad,
+      link: "thepahadisquad.netlify.app",
     },
   ];
 
